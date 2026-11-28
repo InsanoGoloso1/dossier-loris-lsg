@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dossier Loris Leo Schmitt González · Tema 6</title>
+<style>
+:root{--ink:#17243b;--blue:#2457a7;--cyan:#dff4f5;--paper:#f5f8fc;--accent:#f4b942;--muted:#607086}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(130deg,#14294b,#2868a8);color:white;padding:22px max(6vw,22px);display:flex;justify-content:space-between;align-items:center;gap:15px;position:sticky;top:0;z-index:5}
+header strong{letter-spacing:.04em}header a{color:white;text-decoration:none;margin-left:18px;font-size:.92rem}
+.hero{min-height:80vh;padding:65px 8vw;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px;background:linear-gradient(135deg,#eaf5fb,#fff 65%)}
+.kicker{color:var(--blue);font-weight:bold;letter-spacing:.13em;text-transform:uppercase}
+h1{font-size:clamp(2.4rem,6vw,4.7rem);line-height:1.05;margin:.25em 0;color:#14294b}
+.hero h2{font-size:1.4rem;font-weight:400;color:#45617e}
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:30px}
+.meta div{background:white;border:1px solid #dce6f0;border-radius:12px;padding:12px 15px;box-shadow:0 5px 16px #17345b0c}
+.meta b{display:block;color:var(--blue);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.hero-art svg{width:100%;height:auto;max-height:390px}
+main{max-width:1000px;margin:auto;padding:35px 22px 80px}
+section{background:white;border:1px solid #e1e9f1;border-radius:18px;padding:30px;margin:26px 0;box-shadow:0 8px 25px #17345b0a;scroll-margin-top:90px}
+h2{font-size:1.8rem;color:#1c477d;margin-top:0}h3{color:#2457a7;margin-bottom:5px}
+.index ol{columns:2;column-gap:35px;padding-left:25px}.index li{padding:5px 0;break-inside:avoid}.index a{color:#2457a7;text-decoration:none}.index a:hover{text-decoration:underline}
+.topic{display:grid;grid-template-columns:1fr 260px;gap:25px;align-items:center}
+.topic figure{margin:0;background:#f0f7fb;border-radius:14px;padding:12px;text-align:center}
+.topic svg{width:100%;height:auto;max-height:190px}.topic figcaption{font-size:.82rem;color:var(--muted)}
+.note{background:#edf6ff;border-left:4px solid #3980c9;padding:12px 16px;border-radius:7px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{background:#f1f7fc;padding:17px;border-radius:13px}.num{display:inline-grid;place-items:center;width:34px;height:34px;background:#2457a7;color:white;border-radius:50%;font-weight:bold}
+footer{text-align:center;padding:30px;color:var(--muted)}
+@media(max-width:700px){header{position:static;display:block}header nav{margin-top:8px}header a{margin:0 14px 0 0}.hero{grid-template-columns:1fr;padding-top:45px}.hero-art{max-width:420px;margin:auto}.topic{grid-template-columns:1fr}.topic figure{max-width:360px}.index ol{columns:1}.meta{grid-template-columns:1fr}.steps{grid-template-columns:1fr}section{padding:22px}}
+.project-link{display:inline-block;background:#2457a7;color:white;padding:9px 13px;border-radius:9px;text-decoration:none;font-weight:bold}.project-link:hover{background:#173d76}.topic figure img{display:block;width:100%;height:190px;object-fit:cover;border-radius:10px}.hero-art img{display:block;object-fit:cover}.credits{font-size:.82rem;color:#607086;line-height:1.6}</style>
+</head>
+<body>
+<header><strong>DOSSIER · TEMA 6</strong><nav><a href="#portada">Portada</a><a href="#index">Índex</a><a href="#projectes-tinkercad">Projectes</a><a href="#fabricacio">Contingut</a></nav></header>
+<div class="hero" id="portada">
+ <div>
+  <div class="kicker">Tecnologia · 2n d’ESO</div>
+  <h1>Dossier de fabricació digital</h1>
+  <h2>Dossier de LorisLSG</h2>
+  <p>Un recorregut per les tecnologies que permeten transformar un disseny digital en un objecte real.</p>
+  <div class="meta">
+   <div><b>Alumne</b>Loris Leo Schmitt González</div>
+   <div><b>Professor</b>Carles Romero Pelegrin</div>
+   <div><b>Data de lliurament</b>29/11/2026</div>
+   <div><b>Classe</b>2n ESO A / Flexiu 1</div>
+   <div><b>Matèria</b>Tecnologia</div>
+   <div><b>Tema</b>Tema 6</div>
+  </div>
+ </div>
+ <div class="hero-art"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/3D%20printer%20working%20on%20green%20model%20parts.jpg" alt="Impressora 3D real fabricant una peça" style="width:100%;height:330px;object-fit:cover;border-radius:20px;box-shadow:0 12px 30px #17345b25"></div>
+</div>
+<main>
+<section class="index" id="index"><h2>Índex</h2>
+<ol>
+<li><a href="#fabricacio">La fabricació digital</a></li>
+<li><a href="#tecnologies">Tecnologies de fabricació digital</a></li>
+<li><a href="#2d3d">2D i 3D</a></li>
+<li><a href="#cnc">Fresadora CNC</a></li>
+<li><a href="#impressora">Impressora 3D</a></li>
+<li><a href="#modelatge">Modelatge 3D</a></li>
+<li><a href="#passos">Els tres passos de la fabricació digital</a></li>
+<li><a href="#projectes-tinkercad">Projectes personals de Tinkercad</a></li>
+</ol></section>
+
+<section id="fabricacio"><div class="topic"><div><h2>1. La fabricació digital</h2>
+<p>La <b>fabricació digital</b> és un procés que utilitza ordinadors i màquines controlades digitalment per crear objectes físics a partir d’un disseny. Primer es prepara el model amb un programa i després una màquina el fabrica seguint instruccions molt precises.</p>
+<p>Permet crear prototips, peces personalitzades, maquetes, eines i objectes de moltes formes. També facilita repetir una peça amb unes dimensions molt semblants.</p>
+<p class="note"><b>Exemple:</b> dissenyar una peça per a una joguina a l’ordinador i fabricar-la amb una impressora 3D.</p></div>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/3D%20printer%20working%20on%20green%20model%20parts.jpg" alt="Impressora 3D fabricant peces reals" style="width:100%;height:190px;object-fit:cover;border-radius:10px"><figcaption>Impressora 3D fabricant peces reals</figcaption></figure></div></section>
+
+<section id="tecnologies"><div class="topic"><div><h2>2. Tecnologies de fabricació digital</h2>
+<p>Hi ha diverses tecnologies per fabricar objectes a partir d’arxius digitals. Les més habituals són:</p>
+<ul><li><b>Impressió 3D:</b> crea una peça afegint material capa a capa.</li><li><b>Fresatge CNC:</b> dona forma a un material retirant-ne parts amb una eina giratòria.</li><li><b>Tall làser:</b> talla o grava materials amb un raig làser.</li><li><b>Tall de vinil:</b> retalla làmines fines, com vinil adhesiu, seguint un dibuix.</li></ul>
+<p>La tecnologia adequada depèn del material, la forma de la peça, la precisió i el resultat que volem obtenir.</p></div>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/LASER%20CUTTING%20MACHINE%20AT%20PTM%20SHOP.jpg" alt="Màquina de tall làser en un taller de fabricació digital" style="width:100%;height:190px;object-fit:cover;border-radius:10px"><figcaption>Màquina de tall làser en un taller de fabricació digital</figcaption></figure></div></section>
+
+<section id="2d3d"><div class="topic"><div><h2>3. 2D i 3D</h2>
+<p><b>2D (dues dimensions)</b> vol dir que un disseny té amplada i alçada, però no gruix. És pla, com un dibuix, un logotip o una silueta per retallar.</p>
+<p><b>3D (tres dimensions)</b> vol dir que el disseny té amplada, alçada i profunditat. Per això representa un volum, com una tassa, una figura o una peça mecànica.</p>
+<p>Els dissenys 2D es fan servir sovint per gravar o tallar làmines; els dissenys 3D serveixen per fabricar objectes amb volum.</p></div>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Objects%20created%20by%20laser%20cutter%20machine.jpg" alt="Exemples reals de peces tallades amb làser en 2D" style="width:100%;height:190px;object-fit:cover;border-radius:10px"><figcaption>Exemples reals de peces tallades amb làser en 2D</figcaption></figure></div></section>
+
+<section id="cnc"><div class="topic"><div><h2>4. Fresadora CNC</h2>
+<p>Una <b>fresadora CNC</b> és una màquina controlada per ordinador que utilitza una eina de tall que gira molt ràpidament, anomenada fresa. La fresa elimina material d’una peça fins a aconseguir la forma desitjada.</p>
+<p>Pot treballar materials com fusta, plàstic o alguns metalls, segons la màquina i l’eina. S’utilitza per fer ranures, forats, gravats i peces amb formes precises.</p>
+<p class="note"><b>Exemple:</b> fabricar un rètol de fusta amb lletres gravades o retallar una peça plana.</p></div>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/CNC%20Hello%20World.jpg" alt="Fresadora CNC treballant una peça" style="width:100%;height:190px;object-fit:cover;border-radius:10px"><figcaption>Fresadora CNC treballant una peça</figcaption></figure></div></section>
+
+<section id="impressora"><div class="topic"><div><h2>5. Impressora 3D</h2>
+<p>Una <b>impressora 3D</b> és una màquina que fabrica objectes tridimensionals afegint material, normalment plàstic, capa a capa. En les impressores de filament, el material s’escalfa i surt per un broquet molt fi que dibuixa cada capa.</p>
+<p>Abans d’imprimir, el model es prepara amb un programa laminador, que el divideix en capes i crea les instruccions per a la impressora.</p>
+<p class="note"><b>Exemple:</b> imprimir una clau decorativa, una miniatura, un suport per al mòbil o una peça de recanvi.</p></div>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/3D%20Printer%20In%20Action.jpg" alt="Impressora 3D en funcionament" style="width:100%;height:190px;object-fit:cover;border-radius:10px"><figcaption>Impressora 3D en funcionament</figcaption></figure></div></section>
+
+<section id="modelatge"><div class="topic"><div><h2>6. Modelatge 3D</h2>
+<p>El <b>modelatge 3D</b> és el procés de crear i modificar un objecte digital amb volum mitjançant un programa informàtic. Podem començar amb formes bàsiques —cubs, cilindres i esferes— i combinar-les, moure-les, girar-les o canviar-ne la mida.</p>
+<p>Quan el model està acabat, es pot exportar en un format adequat, com ara STL o 3MF, per preparar-lo per a la impressió 3D.</p>
+<p class="note"><b>Exemple:</b> dissenyar un clauer amb les inicials del nostre nom i preparar-lo per imprimir.</p></div>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/BeestPartsCAD.jpg" alt="Exemple de disseny i modelatge assistit per ordinador" style="width:100%;height:190px;object-fit:cover;border-radius:10px"><figcaption>Exemple de disseny i modelatge assistit per ordinador</figcaption></figure></div></section>
+
+<section id="passos"><h2>7. Els tres passos de la fabricació digital</h2>
+<p>Per passar d’una idea a un objecte real, habitualment seguim tres passos principals:</p>
+<div class="steps">
+ <div class="step"><span class="num">1</span><h3>Disseny</h3><p>Creem el dibuix o model amb un programa de disseny 2D o 3D. Decidim la forma, les mides i els detalls de l’objecte.</p><svg viewBox="0 0 180 90" role="img" aria-label="Ordinador amb un disseny"><rect x="35" y="8" width="110" height="62" rx="5" fill="#d9edf7" stroke="#2457a7" stroke-width="4"/><path d="M90 70v12m-25 0h50" stroke="#2457a7" stroke-width="4"/><path d="M62 50l26-29 30 29z" fill="#62b6ad"/></svg></div>
+ <div class="step"><span class="num">2</span><h3>Preparació</h3><p>Adaptem el fitxer a la màquina. El programa genera les instruccions de fabricació i podem revisar paràmetres com la mida, el material o la velocitat.</p><svg viewBox="0 0 180 90" role="img" aria-label="Fitxer digital convertit en instruccions"><path d="M50 10h55l25 25v45H50z" fill="#d9edf7" stroke="#2457a7" stroke-width="4"/><path d="M105 10v25h25M65 48h50m-50 12h50m-50 12h35" stroke="#2457a7" stroke-width="4"/></svg></div>
+ <div class="step"><span class="num">3</span><h3>Fabricació</h3><p>Enviem les instruccions a la màquina, que crea l’objecte. Finalment, el retirem i, si cal, el netegem o li fem acabats.</p><svg viewBox="0 0 180 90" role="img" aria-label="Peça acabada"><path d="M48 66l42-24 42 24-42 19z" fill="#62b6ad" stroke="#2457a7" stroke-width="4"/><path d="M48 66V34l42-22 42 22v32M90 42v43M48 34l42 22 42-22" fill="none" stroke="#2457a7" stroke-width="4"/></svg></div>
+</div>
+<p class="note"><b>Resum:</b> dissenyar → preparar → fabricar. Si el resultat no és correcte, podem modificar el disseny i repetir el procés.</p>
+</section>
+
+
+<section id="projectes-tinkercad">
+<h2>Projectes personals de Tinkercad</h2>
+<p>Aquests són dos dels meus treballs pràctics de disseny 3D fets amb <b>Tinkercad</b>. Els enllaços permeten consultar els projectes a la plataforma.</p>
+<div class="steps">
+ <div class="step">
+  <span class="num">1</span>
+  <h3>Activitat 1 – Loris LSG</h3>
+  <p>Primer projecte de disseny digital.</p>
+  <p><a href="https://www.tinkercad.com/things/bZRtKDNU6Ip-activitat-1-loris-lsg" target="_blank" rel="noopener" style="display:inline-block;background:#2457a7;color:white;padding:10px 15px;border-radius:8px;text-decoration:none">Obrir el projecte a Tinkercad ↗</a></p>
+ </div>
+ <div class="step">
+  <span class="num">2</span>
+  <h3>Escacs – Loris Schmitt</h3>
+  <p>Segon projecte de disseny digital.</p>
+  <p><a href="https://www.tinkercad.com/things/gkN3ivxNcd6-escacslorisschmitt" target="_blank" rel="noopener" style="display:inline-block;background:#2457a7;color:white;padding:10px 15px;border-radius:8px;text-decoration:none">Obrir el projecte a Tinkercad ↗</a></p>
+ </div>
+</div>
+<p class="note">Aquests projectes són exemples pràctics de modelatge 3D: es creen formes digitals que es poden visualitzar i preparar per a la fabricació.</p>
+</section>
+<section id="credits"><h2>Crèdits de les fotografies</h2>
+<p class="credits">Les imatges d’aquest dossier són fotografies reals publicades a Wikimedia Commons. Consulta les pàgines originals per veure’n els autors i les condicions de reutilització:
+<a href="https://commons.wikimedia.org/wiki/File:3D_printer_working_on_green_model_parts.jpg" target="_blank" rel="noopener">impressora 3D</a> ·
+<a href="https://commons.wikimedia.org/wiki/File:LASER_CUTTING_MACHINE_AT_PTM_SHOP.jpg" target="_blank" rel="noopener">taller de fabricació digital</a> ·
+<a href="https://commons.wikimedia.org/wiki/File:Objects_created_by_laser_cutter_machine.jpg" target="_blank" rel="noopener">peces tallades amb làser</a> ·
+<a href="https://commons.wikimedia.org/wiki/File:CNC_Hello_World.jpg" target="_blank" rel="noopener">fresadora CNC</a> ·
+<a href="https://commons.wikimedia.org/wiki/File:3D_Printer_In_Action.jpg" target="_blank" rel="noopener">impressió 3D</a> ·
+<a href="https://commons.wikimedia.org/wiki/File:BeestPartsCAD.jpg" target="_blank" rel="noopener">modelatge CAD</a> ·
+<a href="https://commons.wikimedia.org/wiki/File:CNC_Laser_Cutting_Machine_in_Operation_at_Martin_Guitar_Factory.jpg" target="_blank" rel="noopener">fabricació CNC</a>.
+</p></section>
+
+<section id="projectes-loris">
+<h2>Projectes pràctics de LorisLSG</h2>
+<p>En aquest apartat hi ha els enllaços a les activitats i als dissenys digitals que he fet. Fes clic a cada botó per obrir el projecte en una pestanya nova.</p>
+<div class="steps">
+ <div class="step"><span class="num">1</span><h3>Activitat 1 – Loris LSG</h3><p>Disseny fet amb Tinkercad.</p><p><a class="project-link" href="https://www.tinkercad.com/things/bZRtKDNU6Ip-activitat-1-loris-lsg" target="_blank" rel="noopener">Obrir el projecte a Tinkercad ↗</a></p></div>
+ <div class="step"><span class="num">2</span><h3>Escacs – Loris Schmitt</h3><p>Projecte de disseny 3D d’escacs.</p><p><a class="project-link" href="https://www.tinkercad.com/things/gkN3ivxNcd6-escacslorisschmitt" target="_blank" rel="noopener">Obrir el projecte a Tinkercad ↗</a></p></div>
+ <div class="step"><span class="num">3</span><h3>Neat Fluffy Bigery</h3><p>Un altre disseny creat amb Tinkercad.</p><p><a class="project-link" href="https://www.tinkercad.com/things/hSGRYclC8Mp-neat-fulffy-bigery" target="_blank" rel="noopener">Obrir el projecte a Tinkercad ↗</a></p></div>
+</div>
+<div class="step" style="margin-top:15px">
+ <span class="num">4</span><h3>Projecte de programació a Scratch</h3>
+ <p>Projecte creat amb Scratch. Es pot obrir a l’editor per veure’n el codi i continuar treballant-hi.</p>
+ <p><a class="project-link" href="https://scratch.mit.edu/projects/1443192991/editor" target="_blank" rel="noopener">Obrir el projecte a Scratch ↗</a></p>
+</div>
+<p class="note"><b>Nota:</b> Per veure els dissenys i el projecte, pot ser necessari iniciar sessió o tenir els permisos de visualització corresponents.</p>
+</section>
+</main>
+<footer>Dossier de LorisLSG · Tecnologia · Tema 6 · 2n ESO A / Flexiu 1</footer>
+</body></html>
